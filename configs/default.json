@@ -1,0 +1,52 @@
+{
+  "dataset": "asymmetric",
+  "base_algo": "dbscan",
+  "seed": 109,
+  "category": "Shapes",
+  "search": {
+    "L": 3,
+    "T_max": 10,
+    "B_max": 30,
+    "E_max": null,
+    "scale_steps": [
+      25,
+      5,
+      1
+    ],
+    "scale_radii": [
+      2,
+      2,
+      2
+    ],
+    "max_action_attempts": 8,
+    "gamma": 0.1,
+    "tau": 0.005,
+    "eta": 0.0003,
+    "exploration_noise": 2.0,
+    "replay_capacity": 64,
+    "replay_min_size": 4,
+    "batch_size": 16,
+    "update_budget_multiplier": 4
+  },
+  "representation": {
+    "max_dimensions": 64,
+    "pca_seed": 20261105,
+    "max_radius": 0.5
+  },
+  "partition": {
+    "k_candidates": [
+      10,
+      20,
+      40,
+      80,
+      160
+    ],
+    "max_neighbors": 160,
+    "block_size": 128,
+    "module_size_cleanup": 2,
+    "group_eps": 0.3
+  },
+  "evaluation": {
+    "support_fraction": 0.2
+  }
+}
